@@ -144,7 +144,7 @@ Python (pandas, NumPy, scikit-learn, statsmodels, TensorFlow/Keras, matplotlib) 
 
 ## Project context
 
-- **My role.** An 8-week team capstone (November–December 2024) in which I did most of the work end to end: the data pipeline from the Garak Market source, preprocessing and EDA, the per-commodity LSTM forecasting models, and the Flask dashboard that serves the forecasts.
+- **My role.** An 8-week team capstone (November–December 2024) in which I did most of the work end to end: the data pipeline from the Garak Market source, preprocessing and EDA, the per-commodity LSTM forecasting models, the 52-week seasonal ARIMA forecasts, and the Flask dashboard that serves the forecasts.
 - This repository is the project archive. Some notebooks keep the file names they had in the team's shared drive, and the code is kept as it ran in December 2024 rather than retrofitted.
 - Model choices (LSTM + seasonal ARIMA) followed a review of six Korean papers on agricultural price forecasting; the summaries are committed alongside the modeling notebooks.
 
