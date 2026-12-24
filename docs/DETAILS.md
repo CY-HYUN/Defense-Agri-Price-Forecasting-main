@@ -92,7 +92,7 @@ Result graphs committed alongside the notebook: `actual_predict_graph.png` (test
 - `품목별 평균가격 변화 상관도.ipynb` — commodity price correlation analysis
 - `계절별저렴한품목_월별편차순위.ipynb` — cheapest commodities by season, monthly deviation ranking
 - `감자가격과_가장관련있는_지역찾기.ipynb` — weather station most correlated with potato prices
-- `배추_수확시기별분석_정태빈.ipynb`, `배추_원본_재배지날씨_재배수확기간.ipynb` — cabbage harvest-period vs weather analysis
+- `배추_수확시기별분석.ipynb`, `배추_원본_재배지날씨_재배수확기간.ipynb` — cabbage harvest-period vs weather analysis
 - `생산량과날씨EDA.ipynb`, `날씨데이터_eda.ipynb` — production/weather exploration
 - `재배기간_피처링_시도.ipynb` — cultivation-period feature engineering attempt
 - `전처리/` — 8 notebooks aligning GDP, rates, wages, fuel prices to daily frequency
