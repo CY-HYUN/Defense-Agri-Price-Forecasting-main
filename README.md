@@ -39,7 +39,7 @@ Known limitations of the local run (honest notes):
 - The charts inside each page are **Power BI embeds** that require access to the original workspace; without it you see the page shells only.
 - CSS/JS are referenced with relative paths that Flask does not serve as static files, so pages render unstyled via Flask. The committed Figma design below shows the intended UI.
 - The `/EDA` route returns 500 (`EDA.html` template was never committed) — known dead code.
-- **Data note**: all `*.csv` files are excluded by `.gitignore` (the daily retail-price extracts are not published). Excel sources under `DB/` and `.pkl` intermediates (Git LFS) are in the repo. The modeling notebooks were run on Colab and a class machine and contain hardcoded paths (`/content/...`, `C:/Users/acorn/...`), so they are an archival record of the analysis — browsable on GitHub, not re-runnable end-to-end from a fresh clone.
+- **Data note**: all `*.csv` files are excluded by `.gitignore` (the daily retail-price extracts are not published). Excel sources under `DB/` and `.pkl` intermediates (Git LFS) are in the repo. The modeling notebooks were run on Colab and a class machine and contain hardcoded paths (`/content/...`, `C:/Users/user/...`), so they are an archival record of the analysis — browsable on GitHub, not re-runnable end-to-end from a fresh clone.
 
 ### Browsing the analysis without running it
 
